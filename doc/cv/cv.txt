@@ -148,6 +148,8 @@ optimizing performance for large-scale data processing.
 -   Implemented and delivered the data (competitor, NDC, ingredients,
     classes) resolver for the drug brand names (Python, MySQL, Claude
     Code, TDD, BDD, UMLS and OpenFDA data)
+-   Designed and implemented Jupyter Notebooks infrastructure (Docker,
+    Python)
 
 Deutsche Bank
 
